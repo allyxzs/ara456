@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="200" viewBox="0 0 820 200" role="img" aria-label="ARA 456 Chaveiro">
+  <rect width="820" height="200" fill="#22392e"/>
+  <rect x="28" y="24" width="764" height="152" fill="#5b3a1e"/>
+  <rect x="38" y="34" width="744" height="132" fill="#6f4725"/>
+  <g font-family="Georgia,serif" fill="#f4ecd9">
+    <text x="70" y="92" font-size="44">ARA 456 <tspan fill="#d9b45b">Chaveiro</tspan></text>
+    <text x="72" y="126" font-size="19" font-style="italic" fill="#e8d9b8">Cada chave no seu gancho, nenhum segredo na etiqueta.</text>
+    <text x="72" y="150" font-family="monospace" font-size="13" fill="#cfe0d2">inventário local de chaves SSH e certificados · só metadados · 127.0.0.1:4560</text>
+  </g>
+  <g>
+    <circle cx="688" cy="66" r="13" fill="none" stroke="#d9b45b" stroke-width="4"/>
+    <line x1="688" y1="79" x2="688" y2="94" stroke="#c9b48a" stroke-width="2"/>
+    <rect x="650" y="94" width="76" height="58" rx="4" fill="#fff8e6" stroke="#c9b48a"/>
+    <circle cx="688" cy="104" r="5" fill="#6f4725" stroke="#a33b2a" stroke-width="2"/>
+    <text x="688" y="128" text-anchor="middle" font-family="monospace" font-size="12" fill="#2b2118">0600</text>
+    <text x="688" y="144" text-anchor="middle" font-family="monospace" font-size="11" fill="#2e6b4f">em ordem</text>
+  </g>
+</svg>
